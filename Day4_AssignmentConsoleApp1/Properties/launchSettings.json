@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Day4_AssignmentConsoleApp1": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
